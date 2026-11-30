@@ -16,11 +16,13 @@ Fichiers ressources (cadastre + photo satellite) :  ([voir Sharepoint ENSAN Publ
 **Déroulement de principe**  : 
 
 **1.1 Mise en place du fichier de travail** 
+
 Séance 1 : Introduction 
 - Introduction du cours
 - Mise en place du fichier de TD 
 
 **1.2 Modélisation avec volumétrie simple**
+
 Séance 2 : Modélisation du corps principal de la maison 
 - Dessin des murs RDC et étage R+1 
 - Dessin des dalles  RDC et R+1 
@@ -40,4 +42,5 @@ Séance 5 : Abords de la maison
 - Mise en contexte du plan de RDC avec éléments 2D et hachures de recouvrement 
 
 **1.3 Mise en page pour revue de projet** 
+
 Séance 6 : Mise en page 
